@@ -1,0 +1,19 @@
+{
+  "yearly": {
+    "coef": 0.003937,
+    "p_value": 3.2998653931634616e-07,
+    "r_squared": 0.027,
+    "n_obs": 1012194,
+    "n_periods": 16,
+    "bh_significant_topics": 8
+  },
+  "era": {
+    "coef": 0.014238,
+    "p_value": 3.029676003119417e-07,
+    "r_squared": 0.0269,
+    "n_obs": 1012194,
+    "n_periods": 5,
+    "bh_significant_topics": 7
+  },
+  "conclusion": "Both specifications support H1. See comparison figure for visual overlay."
+}

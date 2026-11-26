@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "coef": 0.014238,
+    "se": 0.00278,
+    "t_stat": 5.122,
+    "p_value": 3.029676003119417e-07,
+    "ci_low": 0.008789,
+    "ci_high": 0.019687,
+    "r_squared": 0.0269,
+    "n_obs": 1012194,
+    "label": "Full sample"
+  },
+  "exclude_era0": {
+    "coef": 0.013656,
+    "se": 0.003371,
+    "t_stat": 4.051,
+    "p_value": 5.0952198666673616e-05,
+    "ci_low": 0.007049,
+    "ci_high": 0.020263,
+    "r_squared": 0.0263,
+    "n_obs": 986467,
+    "label": "Exclude 2008-2012"
+  },
+  "exclude_era4": {
+    "coef": 0.019043,
+    "se": 0.002857,
+    "t_stat": 6.665,
+    "p_value": 2.648650255437661e-11,
+    "ci_low": 0.013443,
+    "ci_high": 0.024643,
+    "r_squared": 0.0285,
+    "n_obs": 859925,
+    "label": "Exclude 2025-2026"
+  },
+  "exclude_both": {
+    "coef": 0.019563,
+    "se": 0.003814,
+    "t_stat": 5.129,
+    "p_value": 2.91611827386452e-07,
+    "ci_low": 0.012087,
+    "ci_high": 0.027038,
+    "r_squared": 0.0279,
+    "n_obs": 834198,
+    "label": "Exclude endpoints"
+  },
+  "balanced_sampling": {
+    "coef": 0.008791,
+    "se": 0.002196,
+    "t_stat": 4.003,
+    "p_value": 6.242547310915342e-05,
+    "ci_low": 0.004487,
+    "ci_high": 0.013094,
+    "r_squared": 0.043,
+    "n_obs": 44979,
+    "label": "Balanced (517/company)"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "candidate_k": [
+    5,
+    7,
+    10,
+    12,
+    15,
+    20
+  ],
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "results": [
+    {
+      "k": 5,
+      "seed": 42,
+      "coherence_cv": 0.4888,
+      "time_seconds": 944.0
+    },
+    {
+      "k": 5,
+      "seed": 100,
+      "coherence_cv": 0.488,
+      "time_seconds": 960.9
+    },
+    {
+      "k": 5,
+      "seed": 2026,
+      "coherence_cv": 0.4934,
+      "time_seconds": 926.6
+    },
+    {
+      "k": 7,
+      "seed": 42,
+      "coherence_cv": 0.5184,
+      "time_seconds": 960.4
+    },
+    {
+      "k": 7,
+      "seed": 100,
+      "coherence_cv": 0.5043,
+      "time_seconds": 973.3
+    },
+    {
+      "k": 7,
+      "seed": 2026,
+      "coherence_cv": 0.4911,
+      "time_seconds": 1125.1
+    },
+    {
+      "k": 10,
+      "seed": 42,
+      "coherence_cv": 0.5173,
+      "time_seconds": 905.1
+    },
+    {
+      "k": 10,
+      "seed": 100,
+      "coherence_cv": 0.5299,
+      "time_seconds": 872.3
+    },
+    {
+      "k": 10,
+      "seed": 2026,
+      "coherence_cv": 0.5148,
+      "time_seconds": 863.6
+    },
+    {
+      "k": 12,
+      "seed": 42,
+      "coherence_cv": 0.5294,
+      "time_seconds": 874.2
+    },
+    {
+      "k": 12,
+      "seed": 100,
+      "coherence_cv": 0.5347,
+      "time_seconds": 866.4
+    },
+    {
+      "k": 12,
+      "seed": 2026,
+      "coherence_cv": 0.5243,
+      "time_seconds": 841.7
+    },
+    {
+      "k": 15,
+      "seed": 42,
+      "coherence_cv": 0.5509,
+      "time_seconds": 839.1
+    },
+    {
+      "k": 15,
+      "seed": 100,
+      "coherence_cv": 0.5308,
+      "time_seconds": 864.6
+    },
+    {
+      "k": 15,
+      "seed": 2026,
+      "coherence_cv": 0.5517,
+      "time_seconds": 864.9
+    },
+    {
+      "k": 20,
+      "seed": 42,
+      "coherence_cv": 0.5522,
+      "time_seconds": 856.3
+    },
+    {
+      "k": 20,
+      "seed": 100,
+      "coherence_cv": 0.5516,
+      "time_seconds": 837.8
+    },
+    {
+      "k": 20,
+      "seed": 2026,
+      "coherence_cv": 0.5507,
+      "time_seconds": 837.6
+    }
+  ],
+  "best_k": 20,
+  "best_seed": 42,
+  "best_coherence": 0.5521514717970728
+}

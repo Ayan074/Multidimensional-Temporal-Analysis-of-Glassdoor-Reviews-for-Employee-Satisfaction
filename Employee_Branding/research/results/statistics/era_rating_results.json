@@ -1,0 +1,26 @@
+[
+  {
+    "coef": 0.102339,
+    "se": 0.026755,
+    "t_stat": 3.825,
+    "p_value": 0.00013076635935422215,
+    "ci_low": 0.0499,
+    "ci_high": 0.154778,
+    "r_squared": 0.0425,
+    "n_obs": 1012194,
+    "rating": "overall_rating",
+    "n_reviews": 1012194
+  },
+  {
+    "coef": 0.072618,
+    "se": 0.036371,
+    "t_stat": 1.997,
+    "p_value": 0.04586924585559716,
+    "ci_low": 0.001332,
+    "ci_high": 0.143904,
+    "r_squared": 0.0447,
+    "n_obs": 752816,
+    "rating": "culture_values",
+    "n_reviews": 752816
+  }
+]

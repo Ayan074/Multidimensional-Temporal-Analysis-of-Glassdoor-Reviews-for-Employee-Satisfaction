@@ -1,0 +1,513 @@
+{
+  "timestamp": "2026-10-30T20:04:19.196515",
+  "min_reviews_threshold": 500,
+  "companies_included": 87,
+  "companies_excluded": 13,
+  "total_reviews": 1073616,
+  "duplicates_removed": 7,
+  "invalid_dates": 176048,
+  "included": [
+    {
+      "company": "AbbVie, Inc.",
+      "file": "Abbvie.xlsx",
+      "reviews": 5891
+    },
+    {
+      "company": "Accenture",
+      "file": "accenture_reviews_final_20260801_142746.xlsx",
+      "reviews": 36827
+    },
+    {
+      "company": "Adobe Systems Incorporated",
+      "file": "Adobe.xlsx",
+      "reviews": 12070
+    },
+    {
+      "company": "Allianz SE",
+      "file": "Allianz Life.xlsx",
+      "reviews": 7759
+    },
+    {
+      "company": "Ally Financial Inc.",
+      "file": "Ally Financial Inc.xlsx",
+      "reviews": 2704
+    },
+    {
+      "company": "American Express",
+      "file": "american express_reviews_final_20260723_190003.xlsx",
+      "reviews": 17399
+    },
+    {
+      "company": "Atlantic Health System, Inc.",
+      "file": "Atlantic Health System.xlsx",
+      "reviews": 1337
+    },
+    {
+      "company": "Atlassian",
+      "file": "Atlassian Inc.xlsx",
+      "reviews": 4129
+    },
+    {
+      "company": "Bain & Company, Inc.",
+      "file": "Bain & Company, Inc.xlsx",
+      "reviews": 9318
+    },
+    {
+      "company": "Baird",
+      "file": "baird_reviews_final_20260729_223320.xlsx",
+      "reviews": 659
+    },
+    {
+      "company": "Bank of America Corporation",
+      "file": "Bank of America_glassdoor-reviews.xlsx",
+      "reviews": 50292
+    },
+    {
+      "company": "Baptist Health South Florida, Inc.",
+      "file": "Bapist health South Florida.xlsx",
+      "reviews": 1945
+    },
+    {
+      "company": "BDO International Limited",
+      "file": "BDO USA.xlsx",
+      "reviews": 12367
+    },
+    {
+      "company": "Box Inc.",
+      "file": "Box,Inc.xlsx",
+      "reviews": 1414
+    },
+    {
+      "company": "Cadence Design Systems",
+      "file": "cadence design systems_reviews_final_20260729_193439.xlsx",
+      "reviews": 2785
+    },
+    {
+      "company": "Calix, Inc.",
+      "file": "Calix.xlsx",
+      "reviews": 1229
+    },
+    {
+      "company": "Camden Property Trust",
+      "file": "camden property trust_reviews_final_20260729_194046.xlsx",
+      "reviews": 966
+    },
+    {
+      "company": "Capital One Financial Corporation",
+      "file": "capital_one_glassdoor-reviews.xlsx",
+      "reviews": 21505
+    },
+    {
+      "company": "CarMax, Inc.",
+      "file": "CarMax.xlsx",
+      "reviews": 8392
+    },
+    {
+      "company": "CHG Healthcare Services, Inc.",
+      "file": "CHG Healthcare Services.xlsx",
+      "reviews": 1087
+    },
+    {
+      "company": "Cisco",
+      "file": "cisco_reviews_final_20260720_231031.xlsx",
+      "reviews": 33572
+    },
+    {
+      "company": "Citadel",
+      "file": "Citadel Enterprise Americas LLC.xlsx",
+      "reviews": 999
+    },
+    {
+      "company": "Credit Acceptance",
+      "file": "credit acceptance_reviews_final_20260730_143617.xlsx",
+      "reviews": 870
+    },
+    {
+      "company": "CrowdStrike",
+      "file": "CrowdStrike.xlsx",
+      "reviews": 1407
+    },
+    {
+      "company": "David Weekley Homes",
+      "file": "david weekley homes_reviews_final_20260729_203129.xlsx",
+      "reviews": 576
+    },
+    {
+      "company": "Deloitte",
+      "file": "Deloitte.xlsx",
+      "reviews": 80000
+    },
+    {
+      "company": "Delta Air Lines",
+      "file": "delta air lines_reviews_final_20260728_220623.xlsx",
+      "reviews": 8139
+    },
+    {
+      "company": "DHL International GmbH",
+      "file": "DHL.xlsx",
+      "reviews": 3911
+    },
+    {
+      "company": "The Dow Chemical Company",
+      "file": "Dow.xlsx",
+      "reviews": 4108
+    },
+    {
+      "company": "Edward Jones",
+      "file": "edward jones_reviews_final_20260802_004304.xlsx",
+      "reviews": 5140
+    },
+    {
+      "company": "Anthem, Inc.",
+      "file": "Elevance Health.xlsx",
+      "reviews": 7342
+    },
+    {
+      "company": "Audio Visual Services Group, LLC",
+      "file": "Encore.xlsx",
+      "reviews": 3238
+    },
+    {
+      "company": "Experian plc",
+      "file": "Experian-reviews.xlsx",
+      "reviews": 6202
+    },
+    {
+      "company": "Ernst & Young Global Ltd",
+      "file": "EY.xlsx",
+      "reviews": 97040
+    },
+    {
+      "company": "First American Financial Corporation",
+      "file": "First American Financial Corporation.xlsx",
+      "reviews": 2106
+    },
+    {
+      "company": "Hackensack Meridian Health",
+      "file": "Hackensack Meridian health.xlsx",
+      "reviews": 1759
+    },
+    {
+      "company": "Hilton",
+      "file": "hilton_reviews_final_20260714_095601.xlsx",
+      "reviews": 11287
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "file": "HPE.xlsx",
+      "reviews": 19395
+    },
+    {
+      "company": "Hyatt Hotels Corporation",
+      "file": "Hyatt Hotels Corporation.xlsx",
+      "reviews": 7515
+    },
+    {
+      "company": "InterContinental Hotels Group PLC",
+      "file": "IHG Hotels & Resorts.xlsx",
+      "reviews": 5372
+    },
+    {
+      "company": "Intuit Inc.",
+      "file": "Intuit Inc.xlsx",
+      "reviews": 14341
+    },
+    {
+      "company": "Kimley-Horn",
+      "file": "kimley-horn_reviews_final_20260730_105408.xlsx",
+      "reviews": 1513
+    },
+    {
+      "company": "Klynveld Peat Marwick Goerdeler International",
+      "file": "KPMG.xlsx",
+      "reviews": 67118
+    },
+    {
+      "company": "Lennar Corporation",
+      "file": "Lennar Corporation.xlsx",
+      "reviews": 1412
+    },
+    {
+      "company": "Marriott International",
+      "file": "marriott international_reviews_final_20260728_110435.xlsx",
+      "reviews": 18506
+    },
+    {
+      "company": "Mastercard Incorporated",
+      "file": "Mastercard_glassdoor-reviews.xlsx",
+      "reviews": 7802
+    },
+    {
+      "company": "Merck & Co., Inc.",
+      "file": "Merck.xlsx",
+      "reviews": 7508
+    },
+    {
+      "company": "MetLife, Inc.",
+      "file": "Metlife_glassdoor-reviews.xlsx",
+      "reviews": 7068
+    },
+    {
+      "company": "Navy Federal Credit Union",
+      "file": "Navy Federal Credit Union.xlsx",
+      "reviews": 3555
+    },
+    {
+      "company": "NVIDIA",
+      "file": "nvidia_reviews_final_20260725_181840.xlsx",
+      "reviews": 5406
+    },
+    {
+      "company": "Panda Restaurant Group, Inc.",
+      "file": "panda restaurant group Inc.xlsx",
+      "reviews": 1855
+    },
+    {
+      "company": "PCL Employees Holdings Ltd.",
+      "file": "PCL Construction.xlsx",
+      "reviews": 1711
+    },
+    {
+      "company": "Plante Moran",
+      "file": "plante moran_reviews_final_20260729_213253.xlsx",
+      "reviews": 774
+    },
+    {
+      "company": "Power Home Remodeling",
+      "file": "power home remodeling_reviews_final_20260801_141302.xlsx",
+      "reviews": 5939
+    },
+    {
+      "company": "Progressive Insurance",
+      "file": "progressive insurance_reviews_final_20260731_172938.xlsx",
+      "reviews": 8495
+    },
+    {
+      "company": "Protiviti Inc.",
+      "file": "Protiviti.xlsx",
+      "reviews": 4814
+    },
+    {
+      "company": "Publix Super Markets, Inc.",
+      "file": "Publix Super Markets.xlsx",
+      "reviews": 21450
+    },
+    {
+      "company": "PulteGroup, Inc.",
+      "file": "PulteGroup,Inc.xlsx",
+      "reviews": 1064
+    },
+    {
+      "company": "PwC",
+      "file": "PwC.xlsx",
+      "reviews": 89352
+    },
+    {
+      "company": "Riot Games",
+      "file": "Riot Games.xlsx",
+      "reviews": 1348
+    },
+    {
+      "company": "Robert Half",
+      "file": "Robert Half Inc.xlsx",
+      "reviews": 13974
+    },
+    {
+      "company": "Rocket",
+      "file": "rocket_reviews_final_20260815_191625.xlsx",
+      "reviews": 3846
+    },
+    {
+      "company": "Ryan, LLC",
+      "file": "Ryan LLc-reviews.xlsx",
+      "reviews": 2089
+    },
+    {
+      "company": "S&P Global",
+      "file": "S&P Global Inc.xlsx",
+      "reviews": 9857
+    },
+    {
+      "company": "Salesforce",
+      "file": "Salesforce_glassdoor-reviews.xlsx",
+      "reviews": 24687
+    },
+    {
+      "company": "SCAN Health Plan",
+      "file": "SCAN Health Plan.xlsx",
+      "reviews": 527
+    },
+    {
+      "company": "Schneider Electric SA",
+      "file": "Schneider Electric Holdings, Inc.xlsx",
+      "reviews": 15450
+    },
+    {
+      "company": "Scripps Health",
+      "file": "Scrips health-reviews.xlsx",
+      "reviews": 1704
+    },
+    {
+      "company": "ServiceNow",
+      "file": "ServiceNow.xlsx",
+      "reviews": 6584
+    },
+    {
+      "company": "Sheetz, Inc.",
+      "file": "Sheetz-reviews.xlsx",
+      "reviews": 2886
+    },
+    {
+      "company": "Stryker Corporation",
+      "file": "stryker.xlsx",
+      "reviews": 8245
+    },
+    {
+      "company": "Synchrony",
+      "file": "synchrony_reviews_final_20260714_163054.xlsx",
+      "reviews": 2558
+    },
+    {
+      "company": "Synopsys, Inc.",
+      "file": "Synopsys Inc.xlsx",
+      "reviews": 5131
+    },
+    {
+      "company": "Target Corporation",
+      "file": "Target.xlsx",
+      "reviews": 90000
+    },
+    {
+      "company": "Texas Health Resources Inc.",
+      "file": "Texas Health Resources, Inc.-reviews.xlsx",
+      "reviews": 2379
+    },
+    {
+      "company": "The Wonderful Company LLC",
+      "file": "The Wonderful Company.xlsx",
+      "reviews": 713
+    },
+    {
+      "company": "The Cheesecake Factory Incorporated",
+      "file": "the_cheesecake_factory_reviews_apify_converted.xlsx",
+      "reviews": 6451
+    },
+    {
+      "company": "Teleperformance SE",
+      "file": "TP.xlsx",
+      "reviews": 80767
+    },
+    {
+      "company": "Trek Bicycle Corporation",
+      "file": "Trek Bicycle.xlsx",
+      "reviews": 906
+    },
+    {
+      "company": "Vertex Pharmaceuticals Incorporated",
+      "file": "Vertex Pharmaceuticals Inc.xlsx",
+      "reviews": 1634
+    },
+    {
+      "company": "Mortgage Research Center, LLC",
+      "file": "Veterans United Home Loans.xlsx",
+      "reviews": 1185
+    },
+    {
+      "company": "W.W. Grainger, Inc.",
+      "file": "W.W. Grainger, Inc.xlsx",
+      "reviews": 5195
+    },
+    {
+      "company": "Wegmans Food Markets",
+      "file": "wegmans food markets_reviews_final_20260725_003558.xlsx",
+      "reviews": 6749
+    },
+    {
+      "company": "Wellstar Health System, Inc.",
+      "file": "Wellstar Health System.xlsx",
+      "reviews": 2868
+    },
+    {
+      "company": "Workiva",
+      "file": "Workiva.xlsx",
+      "reviews": 920
+    },
+    {
+      "company": "World Wide Technology",
+      "file": "world wide technology_reviews_final_20260729_173156.xlsx",
+      "reviews": 2524
+    },
+    {
+      "company": "Zillow, Inc.",
+      "file": "Zillow Group.xlsx",
+      "reviews": 2710
+    }
+  ],
+  "excluded": [
+    {
+      "company": "Alston & Bird LLP",
+      "file": "Alston & Bird.xlsx",
+      "reviews": 247
+    },
+    {
+      "company": "Brightview Senior Living",
+      "file": "brightview senior living_reviews_final_20260813_164939.xlsx",
+      "reviews": 486
+    },
+    {
+      "company": "Crum & Forster Holdings Corp.",
+      "file": "Crum & Forster.xlsx",
+      "reviews": 305
+    },
+    {
+      "company": "Hilcorp Energy Company",
+      "file": "Hilcrop Energy comapny.xlsx",
+      "reviews": 189
+    },
+    {
+      "company": "Jackson Healthcare, LLC",
+      "file": "Jackson Healthcare.xlsx",
+      "reviews": 165
+    },
+    {
+      "company": "Modern Technology Solutions, Inc.",
+      "file": "Modern Technology Solutions, Inc..xlsx",
+      "reviews": 344
+    },
+    {
+      "company": "Perkins Coie LLP",
+      "file": "Perkins Coie LLP.xlsx",
+      "reviews": 366
+    },
+    {
+      "company": "Pinnacle Financial Partners",
+      "file": "pinnacle financial partners_reviews_final_20260729_174749.xlsx",
+      "reviews": 136
+    },
+    {
+      "company": "Shields Health Solutions, LLC.",
+      "file": "Shields Health Solutions.xlsx",
+      "reviews": 392
+    },
+    {
+      "company": "The Breakers Palm Beach",
+      "file": "The Breakers Palm Beach.xlsx",
+      "reviews": 7
+    },
+    {
+      "company": "Tri Pointe Homes, Inc.",
+      "file": "Tri Pointe homes,Inc.xlsx",
+      "reviews": 237
+    },
+    {
+      "company": "United Therapeutics Corporation",
+      "file": "United Therapeutics Corporation.xlsx",
+      "reviews": 231
+    },
+    {
+      "company": "Walker & Dunlop, Inc.",
+      "file": "Walker & Dunlop LLC.xlsx",
+      "reviews": 292
+    }
+  ]
+}

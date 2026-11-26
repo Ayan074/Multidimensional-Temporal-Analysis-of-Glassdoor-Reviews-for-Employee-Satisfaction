@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "coef": 0.003937,
+    "total_change": 0.0591,
+    "p_value": 3.2998653931634616e-07,
+    "ci_low": 0.002426,
+    "ci_high": 0.005449,
+    "n_obs": 1012194,
+    "n_companies": 87,
+    "significant": true
+  },
+  "exclude_2008_2011": {
+    "coef": 0.003841,
+    "total_change": 0.0538,
+    "p_value": 1.0638365282537852e-05,
+    "ci_low": 0.002131,
+    "ci_high": 0.00555,
+    "n_obs": 995897,
+    "n_companies": 87,
+    "significant": true
+  },
+  "exclude_2026": {
+    "coef": 0.003987,
+    "total_change": 0.0558,
+    "p_value": 6.004138522030273e-08,
+    "ci_low": 0.002545,
+    "ci_high": 0.00543,
+    "n_obs": 962162,
+    "n_companies": 87,
+    "significant": true
+  },
+  "exclude_both": {
+    "coef": 0.003886,
+    "total_change": 0.0505,
+    "p_value": 3.577368013541611e-06,
+    "ci_low": 0.002242,
+    "ci_high": 0.005529,
+    "n_obs": 945865,
+    "n_companies": 87,
+    "significant": true
+  },
+  "balanced_sampling": {
+    "coef": 0.002386,
+    "total_change": 0.0358,
+    "p_value": 9.127413573245272e-05,
+    "ci_low": 0.001191,
+    "ci_high": 0.003582,
+    "n_obs": 44979,
+    "n_companies": 87,
+    "significant": true
+  }
+}

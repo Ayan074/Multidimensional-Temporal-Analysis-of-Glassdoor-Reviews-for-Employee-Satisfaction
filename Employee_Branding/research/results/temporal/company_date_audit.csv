@@ -1,0 +1,88 @@
+company_name,total_reviews,valid_years,missing_years,min_year,max_year
+SCAN Health Plan,518,517,1,2010,2026
+David Weekley Homes,554,518,36,2009,2026
+Baird,621,570,51,2008,2026
+The Wonderful Company LLC,687,686,1,2008,2026
+Plante Moran,747,688,59,2008,2026
+Credit Acceptance,848,780,68,2008,2026
+Camden Property Trust,950,864,86,2010,2026
+Trek Bicycle Corporation,882,877,5,2008,2026
+Workiva,897,891,6,2012,2026
+Citadel,965,963,2,2009,2026
+"PulteGroup, Inc.",1021,1017,4,2008,2026
+"CHG Healthcare Services, Inc.",1066,1065,1,2008,2026
+"Mortgage Research Center, LLC",1133,1126,7,2009,2026
+"Calix, Inc.",1217,1215,2,2008,2026
+"Atlantic Health System, Inc.",1274,1269,5,2008,2026
+Riot Games,1297,1294,3,2009,2026
+Kimley-Horn,1466,1334,132,2008,2026
+CrowdStrike,1352,1349,3,2015,2026
+Lennar Corporation,1357,1352,5,2008,2026
+Box Inc.,1382,1378,4,2010,2026
+Vertex Pharmaceuticals Incorporated,1594,1589,5,2008,2026
+PCL Employees Holdings Ltd.,1609,1606,3,2008,2026
+Scripps Health,1641,1634,7,2008,2026
+Hackensack Meridian Health,1701,1699,2,2011,2026
+"Panda Restaurant Group, Inc.",1784,1779,5,2015,2026
+"Baptist Health South Florida, Inc.",1833,1828,5,2008,2026
+First American Financial Corporation,2010,2001,9,2008,2026
+"Ryan, LLC",2013,2008,5,2010,2026
+Synchrony,2436,2245,191,2014,2026
+World Wide Technology,2445,2265,180,2010,2026
+Texas Health Resources Inc.,2290,2282,8,2008,2026
+Cadence Design Systems,2618,2396,222,2008,2026
+Ally Financial Inc.,2606,2602,4,2008,2026
+"Zillow, Inc.",2642,2634,8,2008,2026
+"Wellstar Health System, Inc.",2730,2724,6,2009,2026
+"Sheetz, Inc.",2786,2781,5,2009,2026
+"Audio Visual Services Group, LLC",3168,3157,11,2008,2026
+Navy Federal Credit Union,3409,3401,8,2008,2026
+Rocket,3703,3430,273,2019,2026
+DHL International GmbH,3692,3678,14,2008,2026
+The Dow Chemical Company,3945,3936,9,2008,2026
+Atlassian,3998,3989,9,2010,2026
+Edward Jones,4951,4532,419,2010,2026
+NVIDIA,5126,4577,549,2008,2026
+Protiviti Inc.,4649,4637,12,2008,2026
+"Synopsys, Inc.",4895,4878,17,2008,2026
+"W.W. Grainger, Inc.",5025,5012,13,2008,2026
+InterContinental Hotels Group PLC,5170,5149,21,2008,2026
+Power Home Remodeling,5869,5420,449,2015,2026
+"AbbVie, Inc.",5619,5603,16,2013,2026
+Wegmans Food Markets,6396,5836,560,2008,2026
+Experian plc,6043,6023,20,2008,2026
+The Cheesecake Factory Incorporated,6267,6243,24,2008,2026
+ServiceNow,6333,6314,19,2011,2026
+"MetLife, Inc.",6810,6787,23,2008,2026
+Delta Air Lines,7728,7023,705,2008,2026
+"Anthem, Inc.",7076,7062,14,2014,2026
+Hyatt Hotels Corporation,7232,7210,22,2008,2026
+"Merck & Co., Inc.",7241,7225,16,2008,2026
+Allianz SE,7419,7391,28,2008,2026
+Mastercard Incorporated,7429,7395,34,2017,2026
+Progressive Insurance,8123,7477,646,2013,2026
+Stryker Corporation,7845,7811,34,2008,2026
+"CarMax, Inc.",8103,8072,31,2008,2026
+"Bain & Company, Inc.",8899,8874,25,2008,2026
+S&P Global,9415,9384,31,2008,2026
+Hilton,10791,9875,916,2008,2026
+Adobe Systems Incorporated,11526,11478,48,2008,2026
+BDO International Limited,11941,11897,44,2008,2026
+Robert Half,13650,13612,38,2008,2026
+Intuit Inc.,13978,13935,43,2008,2026
+Schneider Electric SA,14780,14736,44,2008,2026
+American Express,16694,15259,1435,2008,2026
+Marriott International,17718,16182,1536,2008,2026
+Hewlett Packard Enterprise,18558,18520,38,2011,2026
+"Publix Super Markets, Inc.",20403,20333,70,2008,2026
+Capital One Financial Corporation,20708,20648,60,2008,2026
+Salesforce,23602,23524,78,2008,2026
+Cisco,32166,29159,3007,2008,2026
+Accenture,34459,31530,2929,2024,2026
+Bank of America Corporation,48079,47944,135,2008,2026
+Klynveld Peat Marwick Goerdeler International,64569,64569,0,2008,2026
+Deloitte,75706,75706,0,2021,2026
+Teleperformance SE,77057,77057,0,2008,2026
+PwC,85886,85886,0,2008,2026
+Target Corporation,86326,86326,0,2014,2026
+Ernst & Young Global Ltd,92963,92666,297,2008,2026

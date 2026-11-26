@@ -1,0 +1,261 @@
+{
+  "hypothesis": "Culture topic prevalence changes significantly over time (2008-2026)",
+  "operationalization": "Changes in culture-related topic prevalence reflected in employee review discourse",
+  "primary_method": "OLS with company fixed effects and company-clustered standard errors",
+  "secondary_correction": "Benjamini-Hochberg FDR at alpha=0.05",
+  "period_definition": {
+    "baseline": "2008-2011",
+    "annual_periods": "2012-2026",
+    "2026": "Partial year"
+  },
+  "n_documents": 1012194,
+  "n_companies": 87,
+  "n_culture_topics": 9,
+  "primary_analysis": {
+    "outcome": "culture_total",
+    "coef_per_period": 0.003937,
+    "estimated_change_15_steps": 0.0591,
+    "se": 0.000771,
+    "t_stat": 5.105,
+    "p_value": 3.2998653931634616e-07,
+    "ci_95_low": 0.002426,
+    "ci_95_high": 0.005449,
+    "r_squared": 0.027,
+    "n_obs": 1012194,
+    "significant": true
+  },
+  "secondary_analysis": {
+    "n_significant_after_bh": 8,
+    "n_tests": 9,
+    "topic_results": [
+      {
+        "topic_id": 0,
+        "label": "Team Leadership & Communication",
+        "coef": 0.000432,
+        "total_change": 0.0065,
+        "se": 0.000434,
+        "t_stat": 0.996,
+        "p_value": 0.31907635069643014,
+        "ci_low": -0.000418,
+        "ci_high": 0.001283,
+        "r_squared": 0.0094,
+        "n_obs": 1012194,
+        "direction": "increasing",
+        "p_adjusted": 0.319076,
+        "bh_significant": false
+      },
+      {
+        "topic_id": 4,
+        "label": "Work-Life Balance & Culture",
+        "coef": 0.00393,
+        "total_change": 0.059,
+        "se": 0.000324,
+        "t_stat": 12.124,
+        "p_value": 7.915370138310927e-34,
+        "ci_low": 0.003295,
+        "ci_high": 0.004565,
+        "r_squared": 0.0742,
+        "n_obs": 1012194,
+        "direction": "increasing",
+        "p_adjusted": 0.0,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 6,
+        "label": "Negative Management & Toxicity",
+        "coef": -0.00264,
+        "total_change": -0.0396,
+        "se": 0.000353,
+        "t_stat": -7.484,
+        "p_value": 7.220159512880621e-14,
+        "ci_low": -0.003331,
+        "ci_high": -0.001949,
+        "r_squared": 0.0202,
+        "n_obs": 1012194,
+        "direction": "decreasing",
+        "p_adjusted": 0.0,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 10,
+        "label": "High Pressure & Stress",
+        "coef": 0.00151,
+        "total_change": 0.0227,
+        "se": 0.00011,
+        "t_stat": 13.677,
+        "p_value": 1.3907764555630525e-42,
+        "ci_low": 0.001294,
+        "ci_high": 0.001727,
+        "r_squared": 0.0193,
+        "n_obs": 1012194,
+        "direction": "increasing",
+        "p_adjusted": 0.0,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 13,
+        "label": "Employee Care & Respect",
+        "coef": -0.000622,
+        "total_change": -0.0093,
+        "se": 0.000243,
+        "t_stat": -2.563,
+        "p_value": 0.010371550097912173,
+        "ci_low": -0.001098,
+        "ci_high": -0.000146,
+        "r_squared": 0.0273,
+        "n_obs": 1012194,
+        "direction": "decreasing",
+        "p_adjusted": 0.013335,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 15,
+        "label": "Friendly Work Environment",
+        "coef": 0.003093,
+        "total_change": 0.0464,
+        "se": 0.000339,
+        "t_stat": 9.129,
+        "p_value": 6.89131912086263e-20,
+        "ci_low": 0.002429,
+        "ci_high": 0.003757,
+        "r_squared": 0.0283,
+        "n_obs": 1012194,
+        "direction": "increasing",
+        "p_adjusted": 0.0,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 16,
+        "label": "Organizational Culture & Change",
+        "coef": 0.000365,
+        "total_change": 0.0055,
+        "se": 0.000161,
+        "t_stat": 2.261,
+        "p_value": 0.023774776229828033,
+        "ci_low": 4.9e-05,
+        "ci_high": 0.000682,
+        "r_squared": 0.0457,
+        "n_obs": 1012194,
+        "direction": "increasing",
+        "p_adjusted": 0.026747,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 18,
+        "label": "Culture & Belonging",
+        "coef": -0.003132,
+        "total_change": -0.047,
+        "se": 0.00031,
+        "t_stat": -10.113,
+        "p_value": 4.839547526707236e-24,
+        "ci_low": -0.003739,
+        "ci_high": -0.002525,
+        "r_squared": 0.0747,
+        "n_obs": 1012194,
+        "direction": "decreasing",
+        "p_adjusted": 0.0,
+        "bh_significant": true
+      },
+      {
+        "topic_id": 19,
+        "label": "Work Hours & Flexibility",
+        "coef": 0.001001,
+        "total_change": 0.015,
+        "se": 0.000151,
+        "t_stat": 6.646,
+        "p_value": 3.011791614094691e-11,
+        "ci_low": 0.000706,
+        "ci_high": 0.001296,
+        "r_squared": 0.0606,
+        "n_obs": 1012194,
+        "direction": "increasing",
+        "p_adjusted": 0.0,
+        "bh_significant": true
+      }
+    ]
+  },
+  "categorical_period_robustness": {
+    "f_statistic": 30.59670806509516,
+    "p_value": 4.2324248575667035e-28,
+    "df_num": 15,
+    "df_denom": 1012092,
+    "period_coefficients": [
+      {
+        "period": "2012",
+        "coef_vs_baseline": 0.004593821302807221,
+        "p_value": 0.2424105564177429
+      },
+      {
+        "period": "2013",
+        "coef_vs_baseline": 0.008080003557428096,
+        "p_value": 0.011513418886094676
+      },
+      {
+        "period": "2014",
+        "coef_vs_baseline": 0.008211220587255983,
+        "p_value": 0.04108169804305316
+      },
+      {
+        "period": "2015",
+        "coef_vs_baseline": 0.013385898895350605,
+        "p_value": 0.08883298447738244
+      },
+      {
+        "period": "2016",
+        "coef_vs_baseline": 0.016110990988996748,
+        "p_value": 0.017188671416768095
+      },
+      {
+        "period": "2017",
+        "coef_vs_baseline": 0.023209932457439072,
+        "p_value": 0.00016187815197895943
+      },
+      {
+        "period": "2018",
+        "coef_vs_baseline": 0.029191513520067217,
+        "p_value": 9.566250181406878e-10
+      },
+      {
+        "period": "2019",
+        "coef_vs_baseline": 0.04121182968422205,
+        "p_value": 1.9014201983646758e-26
+      },
+      {
+        "period": "2020",
+        "coef_vs_baseline": 0.057748418564741326,
+        "p_value": 3.1405564622008836e-50
+      },
+      {
+        "period": "2021",
+        "coef_vs_baseline": 0.058912715882492736,
+        "p_value": 1.4530983475725392e-40
+      },
+      {
+        "period": "2022",
+        "coef_vs_baseline": 0.05671088407467005,
+        "p_value": 9.871718899076351e-37
+      },
+      {
+        "period": "2023",
+        "coef_vs_baseline": 0.05012398755115742,
+        "p_value": 2.449029431755714e-26
+      },
+      {
+        "period": "2024",
+        "coef_vs_baseline": 0.050000243582640415,
+        "p_value": 1.908315879541874e-20
+      },
+      {
+        "period": "2025",
+        "coef_vs_baseline": 0.04752696563444264,
+        "p_value": 2.988116112871935e-11
+      },
+      {
+        "period": "2026",
+        "coef_vs_baseline": 0.06265287714914768,
+        "p_value": 4.5214939770977403e-07
+      }
+    ]
+  },
+  "verdict": "H1 supported"
+}
