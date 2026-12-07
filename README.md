@@ -9,10 +9,8 @@
 [![Statsmodels](https://img.shields.io/badge/Statsmodels-0.15.0-150458?style=for-the-badge)](https://www.statsmodels.org/)
 [![Corpus](https://img.shields.io/badge/Reviews-1%2C073%2C616-2E75B6?style=for-the-badge)](#dataset--corpus-pipeline)
 [![Companies](https://img.shields.io/badge/Companies-87-548235?style=for-the-badge)](#dataset--corpus-pipeline)
-[![LaTeX Report](https://img.shields.io/badge/Report-LaTeX%20%2F%20PDF-008080?style=for-the-badge)](research/reports/FLAME_Research_Report.tex)
 
-*MSc Term Project — Department of Computer Science, Ramakrishna Mission Vivekananda Educational and Research Institute (RKMVERI)*  
-*Author: **Ayan Kumar Batabyal** (`B2530074`) · Supervised by: **Prof. Debraj Bhattacharjee** (FLAME University)*
+**Author:** Ayan Kumar Batabyal
 
 </div>
 
@@ -95,7 +93,7 @@ flowchart LR
     D --> E["5. Classification<br/>classify_topics.py<br/>9 Culture / 11 Non-Culture"]
     E --> F["6. Panel Econometrics<br/>temporal_test.py & era_analysis.py<br/>OLS + Company FE + Clustered SEs<br/>N = 1,012,194"]
     F --> G["7. Robustness & Ratings<br/>robustness_checks.py<br/>rating_trends.py"]
-    G --> H["8. Figures & Report<br/>generate_plots.py · era_figures.py<br/>FLAME_Research_Report.tex"]
+    G --> H["8. Visualisation<br/>generate_plots.py · era_figures.py<br/>lda_visualize.py"]
 ```
 
 ### Dataset & Corpus Pipeline
@@ -167,14 +165,8 @@ Employee_Branding/
 │   │   ├── robustness/                   # Year-level & era-level robustness JSONs
 │   │   ├── statistics/                   # Hypothesis test, BH-FDR, rating & topic frequency outputs
 │   │   └── temporal/                     # Yearly topic means & company date audit CSVs
-│   ├── reports/
-│   │   └── FLAME_Research_Report.tex     # Complete Overleaf-ready LaTeX research report
 │   └── requirements.txt                  # Pinned research pipeline dependencies
 │
-├── FLAME_Research_Report_Final_Draft.pdf # Compiled MSc project report (PDF)
-├── Employee_Branding_Project_report.pdf  # Project report version
-├── Methodology Architecture_ LDA Workplace Culture Framework.png
-├── project_overview.md                   # Stage-by-stage technical summary
 ├── requirements.txt                      # Scraper dependencies
 └── .env.example                          # Environment variable template for scraper credentials
 ```
@@ -284,28 +276,3 @@ python -m glassdoor_scraper.main --clear-checkpoint
 To add new companies, append entries to `COMPANIES` in `glassdoor_scraper/config.py` using the company's Glassdoor URL slug and `E{ID}` employer code (`.../CompanyName-Reviews-E{ID}.htm`). Outputs and checkpoints are saved in `glassdoor_scraper/data/`.
 
 </details>
-
----
-
-## Report & Reproducibility
-
-- **LaTeX Source:** [`research/reports/FLAME_Research_Report.tex`](research/reports/FLAME_Research_Report.tex) (Overleaf-ready, complete tables, equations, BH-corrected outputs, and figure references).
-- **Compiled Reports:** [`FLAME_Research_Report_Final_Draft.pdf`](FLAME_Research_Report_Final_Draft.pdf) and [`Employee_Branding_Project_report.pdf`](Employee_Branding_Project_report.pdf).
-- **Machine-Readable Results:** All summary statistics, topic classifications, regression coefficients, and robustness metrics are stored in [`research/results/`](research/results/).
-
----
-
-## Ethics & Data Availability
-
-- This project analyses publicly available employer reviews for **academic research purposes only**.
-- No personally identifying reviewer information is collected or processed.
-- In compliance with Glassdoor's Terms of Service, raw review text datasets (`master_dataset.*`, raw `.xlsx` exports) are excluded from public redistribution; derived aggregate results, topic definitions, code, and figures are provided for methodological transparency and reproducibility.
-
----
-
-<div align="center">
-
-**Ayan Kumar Batabyal** · MSc in Data Science and Artificial Intelligence · RKMVERI, Belur Math, India  
-Supervised by **Prof. Debraj Bhattacharjee** · FLAME University
-
-</div>
